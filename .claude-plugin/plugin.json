@@ -11,7 +11,9 @@
   "documentationUrl": "https://dados.dirin.com.br/conector",
   "privacyPolicyUrl": "https://dados.dirin.com.br/privacidade",
   "termsOfServiceUrl": "https://dados.dirin.com.br/termos",
-  "icon": "./icon.png",
+  "supportUrl": "https://dados.dirin.com.br/conector",
+  "repository": "https://github.com/DIRIN-team/dirin-dados-plugin",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": ["rpps", "efpc", "previdência", "fundos de investimento", "enquadramento"]
 }
