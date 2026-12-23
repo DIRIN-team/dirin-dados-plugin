@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dirin-dados": {
+      "type": "http",
+      "url": "https://dados.dirin.com.br/api/mcp"
+    }
+  }
+}
